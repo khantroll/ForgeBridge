@@ -1,6 +1,6 @@
 # Fog, vision and light animation capture — 2026-11-06 (Claude, Toolkit 0.5.1.18)
 
-Raw files stay on Xenos (adventure geometry is not committed):
+Raw files stay on the test machine (adventure geometry is not committed):
 `MyAssets/Maps/FB Capture Base.rwmap|.rwmeta` (Count's Lair, saved unchanged with
 Save as new) and `MyAssets/Maps/FB Capture Effects.rwmap|.rwmeta` (same map, then the
 edits below, then Save map). `base-vs-effects.decoded.diff` is the decoded NRBF diff
